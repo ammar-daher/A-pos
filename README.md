@@ -1,1 +1,6 @@
-# A-pos
+{
+  "version_code": 6,
+  "version_name": "1.0.1",
+  "apk_url": "https://github.com/ammar-daher/al_wasset.pos/releases/download/v1.0.0/app-release.apk",
+  "update_notes": "النسخة التجريبية الأولى للتطبيق"
+}
